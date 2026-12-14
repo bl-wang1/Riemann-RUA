@@ -1,0 +1,23 @@
+{
+  "api": "openai",
+  "api_base": "http://127.0.0.1:18380/v1",
+  "model": "Riemann-RUA-27B",
+  "model_key_env": "",
+  "reasoning_effort": "",
+  "temperature": 0.0,
+  "max_tokens": 24576,
+  "context_window_tokens": 65536,
+  "stream": false,
+  "history_reasoning": false,
+  "tool_choice": "required",
+  "compact_progress_history": true,
+  "deduplicate_images": true,
+  "context_reprojection_retries": 1,
+  "retries": 10,
+  "request_timeout_s": 600.0,
+  "extra_body": {
+    "chat_template_kwargs": {
+      "enable_thinking": true
+    }
+  }
+}
